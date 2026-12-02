@@ -1,2 +1,2 @@
-# joaanabloore.com
+# joannabloore.com
 
